@@ -1,6 +1,6 @@
 # Jotaium's Context Proxy
 
-> **Stop paying full price for broken LLM prompt caches — and stop paying rent on 300K tokens of dead logs.**
+> **I was the leading brain of this project, but all of the typed below is AI type shi, READ THE CODE AND USE IT ON YOUR OWN, I did test the token efficiency and it did return good results, but I still haven't tested it on the long run**
 
 A lightweight local HTTP proxy and agent lifecycle hook toolkit built to solve the **Prompt Prefix Cache vs. Context Bloat** paradox in coding agents.
 
