@@ -1,0 +1,19 @@
+# Virtual environments & Python build artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local runtime state, swap cache, telemetry logs & reports
+.cache/
+logs/
+*.jsonl
+*.html
+.env
+.DS_Store
